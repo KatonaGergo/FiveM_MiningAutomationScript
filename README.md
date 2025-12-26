@@ -27,7 +27,7 @@ The script continuously monitors your screen and performs these actions automati
    ```
 
 2. **Download the script:**
-   - Save `fivem.py` to your desired location
+   - Save `FiveM_Mining.py` to your desired location
 
 ## 🚀 Usage
 
