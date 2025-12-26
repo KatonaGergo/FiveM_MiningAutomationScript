@@ -1,4 +1,4 @@
-# FiveM Minigame Automation Script
+# FiveM Mining Automation Script
 
 An automated Python script that detects and completes color-based minigames in FiveM by monitoring screen regions for blue and red color overlaps, then automatically triggering the appropriate actions.
 
